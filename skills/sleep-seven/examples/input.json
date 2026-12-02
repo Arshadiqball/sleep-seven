@@ -1,0 +1,33 @@
+{
+  "summary": "Short week. Bedtime drifted past midnight.",
+  "nights": [
+    {
+      "hours": 6,
+      "bedtime": "00:30"
+    },
+    {
+      "hours": 6.5,
+      "bedtime": "00:10"
+    },
+    {
+      "hours": 7,
+      "bedtime": "23:40"
+    },
+    {
+      "hours": 6,
+      "bedtime": "01:00"
+    },
+    {
+      "hours": 5.5,
+      "bedtime": "01:20"
+    },
+    {
+      "hours": 8,
+      "bedtime": "23:00"
+    },
+    {
+      "hours": 6,
+      "bedtime": "00:00"
+    }
+  ]
+}
